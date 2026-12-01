@@ -9,7 +9,7 @@ My work develops foundations for reliable, valid, and trustworthy data-driven co
 Previously I was a Ram and Vijay Shriram Postdoctoral Fellow at Stanford University, affiliated with Stanford Data Science.
 I obtained my PhD in Electrical Engineering and Computer Sciences from UC Berkeley in 2023. 
 
-In Spring 2026 I taught [Reliability and Validity in Artificial Intelligence](https://tijana-zrnic.github.io/stats357/).
+In Spring 2026 I taught [Reliability and Validity in Artificial Intelligence](https://tijana-zrnic.github.io/stats357/spring2026/).
 
 **We are looking for a postdoc to work on AI oversight!** Please see details and apply [here](https://aioversight.stanford.edu).
 

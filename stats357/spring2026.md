@@ -1,6 +1,7 @@
 ---
 layout: course
 title: STATS 357 / MS&E 330 — Reliability and Validity in Artificial Intelligence
+permalink: /stats357/spring2026/
 ---
 
 # STATS 357 / MS&E 330: Reliability and Validity in Artificial Intelligence
