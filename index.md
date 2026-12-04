@@ -22,6 +22,10 @@ office: E248 CoDa
 
 (* denotes equal contribution, α-β denotes alphabetical ordering)
 
+_Knowing When to Intervene: Causal Evaluation of AI Agents_\
+A. Sawarni, W. Xing, T. Zrnic, R. Johari, V. Syrgkanis\
+_Preprint_ [arxiv](https://arxiv.org/abs/2611.09792)
+
 _Reliable AI-Assisted Decisions via Selective Auditing_\
 (α-β) I. Gibbs, E. L. Han, R. J. Tibshirani, T. Zrnic\
 _Preprint_ [arxiv](https://arxiv.org/abs/2610.31662)
