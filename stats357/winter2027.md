@@ -26,7 +26,9 @@ Mon/Wed 9:30am-10:50am, [ROOM TBD]
 
 Instructor: Tijana Zrnic
 
-- Office hours: [TBD], [CoDa E248](https://campus-map.stanford.edu/?id=07-430)
+- Office hours: Mon 11am-12pm, [CoDa E248](https://campus-map.stanford.edu/?id=07-430)
+
+Teaching assistant: Sarah Zhao
 
 ---
 
