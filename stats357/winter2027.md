@@ -18,7 +18,7 @@ Tijana Zrnic, Stanford University, Winter 2027
 
 ## Lectures
 
-Mon/Wed 9:30am-10:50am, [ROOM TBD]
+Mon/Wed 9:30am-10:50am, [McCullough 115](https://campus-map.stanford.edu/?id=04-490)
 
 ---
 
