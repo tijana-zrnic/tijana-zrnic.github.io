@@ -61,13 +61,13 @@ Prerequisites include mathematical maturity in probability, statistics, and opti
 | 13      | Feb 22 | AI for science; Prediction-powered inference (PPI)                  | [21]               |
 | 14      | Feb 24 | PPI pt. 2                                                           | [22; 23]           |
 | 15      | Mar 1  | AI-assisted annotation and decision-making                          | [24; 25]           |
-| 16      | Mar 3  | AI-assisted annotation and decision-making pt. 2                    |                    |
-| 17      | Mar 8  | Data attribution                                                    | [26; 27]           |
+| 16      | Mar 3  | AI-assisted annotation and decision-making pt. 2                    | [26; 27]           |
+| 17      | Mar 8  | Data attribution                                                    | [28; 29]           |
 | 18      | Mar 10 | _Frontier lecture_                                                  | see signup sheet   |
 
 "Frontier lectures" will consist of student presentations of frontier papers related to the class topics.
 
-[1] M. Hardt. [The Emerging Science of Machine Learning Benchmarks](https://mlbenchmarks.org). _https://mlbenchmarks.org_, 2025.  
+[1] M. Hardt. [The Emerging Science of Machine Learning Benchmarks](https://mlbenchmarks.org). _Princeton University Press_, 2026.  
 [2] S. Bates, T. Hasie, R. Tibshirani. [Cross-Validation: What Does It Estimate and How Well Does It Do It?](https://arxiv.org/abs/2104.00673) _Journal of the American Statistical Association (JASA)_, 2024.  
 [3] S. Wager. [Cross-Validation, Risk Estimation, and Model Selection: Comment on a Paper by Rosset and Tibshirani](https://arxiv.org/abs/1909.11696). _Journal of the American Statistical Association (JASA)_, 2020.  
 [4] L. Gao, J. Schulman, J. Hilton. [Scaling Laws for Reward Model Overoptimization](https://proceedings.mlr.press/v202/gao23h). _International Conference on Machine Learning (ICML)_, 2023.  
@@ -88,19 +88,21 @@ Prerequisites include mathematical maturity in probability, statistics, and opti
 [19] M. Kim, A. Ghorbani, J. Zou. [Multiaccuracy: Black-Box Post-Processing for Fairness in Classification](https://dl.acm.org/doi/abs/10.1145/3306618.3314287). _AAAI/ACM Conference on AI, Ethics, and Society (AIES)_, 2019.  
 [20] I. Gibbs, J. J. Cherian, E. J. Candès. [Conformal Prediction with Conditional Guarantees](https://academic.oup.com/jrsssb/article/87/4/1100/8058684?guestAccessKey=). _Journal of the Royal Statistical Society: Series B (JRSSB)_, 2025.  
 [21] A. N. Angelopoulos, S. Bates, C. Fannjiang, M. I. Jordan, T. Zrnic. [Prediction-Powered Inference](https://www.science.org/doi/full/10.1126/science.adi6000). _Science_, 2023.  
-[22] A. N. Angelopoulos, J. C. Duchi, T. Zrnic. [PPI++: Efficient Prediction-Powered Inference](https://arxiv.org/abs/2311.01453). 2023.  
+[22] A. N. Angelopoulos, J. C. Duchi, T. Zrnic. [PPI++: Efficient Prediction-Powered Inference](https://arxiv.org/abs/2311.01453). _Annals of Applied Statistics (AoAS)_, 2026.  
 [23] T. Zrnic, E. J. Candès. [Cross-Prediction-Powered Inference](https://www.pnas.org/doi/abs/10.1073/pnas.2322083121). _Proceedings of the National Academy of Sciences (PNAS)_, 2024.  
-[24] A. P. Dawid, A. M. Skene. [Maximum Likelihood Estimation of Observer Error‐Rates Using the EM Algorithm](https://rss.onlinelibrary.wiley.com/doi/abs/10.2307/2346806). Journal of the Royal Statistical Society: Series C (JRSSC), 1979.  
+[24] A. P. Dawid, A. M. Skene. [Maximum Likelihood Estimation of Observer Error‐Rates Using the EM Algorithm](https://rss.onlinelibrary.wiley.com/doi/abs/10.2307/2346806). _Journal of the Royal Statistical Society: Series C (JRSSC)_, 1979.  
 [25] E. J. Candès, A. Ilyas, T. Zrnic. [Probably Approximately Correct Labels](https://arxiv.org/abs/2506.10908). _International Conference on Machine Learning (ICML)_, 2026.  
-[26] P. W. Koh, P. Liang. [Understanding Black-box Predictions via Influence Functions](https://proceedings.mlr.press/v70/koh17a?ref=https://githubhelp.com). _International Conference on Machine Learning (ICML)_, 2017.  
-[27] A. Ilyas, S. M. Park, L. Engstrom, G. Leclerc, A. Madry. [Datamodels: Predicting Predictions from Training Data](https://arxiv.org/abs/2202.00622). _International Conference on Machine Learning (ICML)_, 2022.
+[26] I. Gibbs, E. L. Han, R. J. Tibshirani, T. Zrnic. [Reliable AI-Assisted Decisions via Selective Auditing](https://arxiv.org/abs/2610.31662). 2026.  
+[27] H. Mozannar, D. Sontag. [Consistent Estimators for Learning to Defer to an Expert](https://proceedings.mlr.press/v119/mozannar20b.html). _International Conference on Machine Learning (ICML)_, 2020.  
+[28] P. W. Koh, P. Liang. [Understanding Black-box Predictions via Influence Functions](https://proceedings.mlr.press/v70/koh17a?ref=https://githubhelp.com). _International Conference on Machine Learning (ICML)_, 2017.  
+[29] A. Ilyas, S. M. Park, L. Engstrom, G. Leclerc, A. Madry. [Datamodels: Predicting Predictions from Training Data](https://arxiv.org/abs/2202.00622). _International Conference on Machine Learning (ICML)_, 2022.
 
 ---
 
 ## Grading
 
 If you are taking the class for a letter grade:  
-Homework (40%): four biweekly problem sets with math and coding problems  
+Homework (40%): four biweekly problem sets with math and coding problems graded in an in-person grading session with the TA
 Frontier lecture presentation (10%): one ~10 minute group presentation of a paper you will choose  
 Final project (50%): group final project on a topic broadly related to the class
 
