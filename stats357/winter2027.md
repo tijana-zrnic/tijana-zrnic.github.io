@@ -50,20 +50,20 @@ Prerequisites include mathematical maturity in probability, statistics, and opti
 | 4       | Jan 13 | Overfitting pt. 2: benchmark contamination                          | [5]                |
 |         | Jan 18 | MLK Day (no class)                                                  |                    |
 | 5       | Jan 20 | Internal, external, & construct validity                            | [6; 7; 8]          |
-| 6       | Jan 25 | _Frontier lecture_                                                  | see signup sheet   |
+| 6       | Jan 25 | _Frontier lecture_                                                  | TBD                |
 | 7       | Jan 27 | Distribution shift                                                  | [9, Ch. 1 & 6; 10] |
 | 8       | Feb 1  | Predictive inference; Conformal prediction                          | [11]               |
 | 9       | Feb 3  | Predictive inference under distribution shift                       | [12; 13; 14]       |
 | 10      | Feb 8  | Calibration                                                         | [15; 16; 17]       |
 | 11      | Feb 10 | Multicalibration; Multiaccuracy                                     | [18; 19; 20]       |
 |         | Feb 15 | Presidents' Day (no class)                                          |                    |
-| 12      | Feb 17 | _Frontier lecture_                                                  | see signup sheet   |
+| 12      | Feb 17 | _Frontier lecture_                                                  | TBD                |
 | 13      | Feb 22 | AI for science; Prediction-powered inference (PPI)                  | [21]               |
 | 14      | Feb 24 | PPI pt. 2                                                           | [22; 23]           |
 | 15      | Mar 1  | AI-assisted annotation and decision-making                          | [24; 25]           |
 | 16      | Mar 3  | AI-assisted annotation and decision-making pt. 2                    | [26; 27]           |
 | 17      | Mar 8  | Data attribution                                                    | [28; 29]           |
-| 18      | Mar 10 | _Frontier lecture_                                                  | see signup sheet   |
+| 18      | Mar 10 | _Frontier lecture_                                                  | TBD                |
 
 "Frontier lectures" will consist of student presentations of frontier papers related to the class topics.
 
